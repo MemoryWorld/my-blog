@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ricardo's Digital Nexus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              panel: "#111318",
+              border: "#2a2f3a",
+              accent: "#7dd3fc",
+              muted: "#9ca3af",
+            },
+            boxShadow: {
+              glow: "0 0 0 1px rgba(125,211,252,0.2), 0 8px 30px rgba(0,0,0,0.4)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-black text-slate-100 antialiased selection:bg-cyan-300/20">
+    <div class="min-h-screen">
+      <header class="sticky top-0 z-50 border-b border-border/80 bg-black/80 backdrop-blur">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+          <a href="#top" class="text-sm font-medium tracking-wide text-slate-100 sm:text-base">
+            Ricardo's Digital Nexus
+          </a>
+          <div class="flex items-center gap-3">
+            <label for="langSwitcher" class="sr-only">Language</label>
+            <select
+              id="langSwitcher"
+              class="rounded-md border border-border bg-panel px-2 py-1 text-sm text-slate-100 outline-none ring-0 focus:border-accent"
+            >
+              <option value="en">EN</option>
+              <option value="cn">CN</option>
+              <option value="es">ES</option>
+              <option value="pt">PT</option>
+            </select>
+            <a
+              id="subscribeButton"
+              href="https://x.com/chnfshn86989920"
+              target="_blank"
+              rel="noreferrer"
+              class="rounded-md border border-cyan-400/50 bg-cyan-500/10 px-3 py-2 text-xs font-semibold uppercase tracking-wide text-cyan-300 transition hover:bg-cyan-500/20 sm:text-sm"
+            >
+              Subscribe to My X
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top" class="mx-auto max-w-6xl space-y-16 px-4 py-10 sm:px-6 sm:py-14">
+        <section class="space-y-4">
+          <p class="text-xs uppercase tracking-[0.2em] text-cyan-300/80">Super Individual Tech Expert</p>
+          <h1 id="heroTitle" class="text-3xl font-semibold leading-tight sm:text-5xl">
+            Ricardo's Digital Nexus
+          </h1>
+          <p
+            id="heroSubtitle"
+            class="max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base"
+          >
+            Strategic systems thinking, AI infrastructure rigor, and execution built for the age of intelligent products.
+          </p>
+        </section>
+
+        <section class="grid gap-5 rounded-xl border border-border bg-panel/70 p-4 shadow-glow sm:p-6">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <h2 id="consultingHeader" class="text-2xl font-semibold">Strategic Consulting</h2>
+            <span
+              class="rounded-md border border-cyan-400/30 bg-cyan-400/10 px-2 py-1 text-xs text-cyan-200"
+              id="chatIdentity"
+            >Top-tier Intelligence · 顶级智能</span>
+          </div>
+          <p id="consultingLead" class="text-sm text-slate-300">
+            Describe your goals, bottlenecks, or roadmap. Mention "1-on-1 consultation" to see live rates.
+          </p>
+
+          <div class="rounded-lg border border-border bg-black/40 p-3">
+            <div id="chatLog" class="max-h-64 space-y-3 overflow-y-auto pr-1 text-sm sm:max-h-80">
+              <div class="rounded-md border border-border bg-panel p-3 text-slate-200">
+                Top-tier Intelligence: Ready to map your next move.
+              </div>
+            </div>
+            <div class="mt-3 flex flex-col gap-2 sm:flex-row">
+              <input
+                id="chatInput"
+                type="text"
+                placeholder="Type here..."
+                class="w-full rounded-md border border-border bg-panel px-3 py-2 text-sm text-slate-100 outline-none focus:border-accent"
+              />
+              <button
+                id="sendBtn"
+                class="rounded-md border border-cyan-400/40 bg-cyan-500/10 px-4 py-2 text-sm font-medium text-cyan-200 transition hover:bg-cyan-500/20"
+              >
+                Send
+              </button>
+            </div>
+            <div
+              id="apiHookBox"
+              class="mt-4 rounded-md border border-dashed border-cyan-400/30 bg-cyan-500/5 p-3 text-xs text-cyan-100"
+            >
+              API Hook Placeholder: connect your local Hermes Agent endpoint here (e.g. <code>/api/hermes-agent</code>).
+            </div>
+          </div>
+        </section>
+
+        <section class="space-y-4">
+          <h2 id="verticalHeader" class="text-2xl font-semibold">Vertical AI Solutions</h2>
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-xl border border-border bg-panel p-4 shadow-glow">
+              <h3 id="agentOneTitle" class="text-base font-semibold text-cyan-200">KO Model Sentinel &amp; Customizer</h3>
+              <p id="agentOneDesc" class="mt-2 text-sm leading-relaxed text-slate-300">
+                A specialized RAG-based agent trained on a 10-year model database. Identifies if your model is a KO product and provides bespoke modification/repainting schemes.
+              </p>
+            </article>
+            <article class="rounded-xl border border-border bg-panel p-4">
+              <h3 class="text-base font-semibold text-slate-200">Edge Ops Optimizer</h3>
+              <p class="mt-2 text-sm text-slate-400">Coming Soon</p>
+            </article>
+            <article class="rounded-xl border border-border bg-panel p-4">
+              <h3 class="text-base font-semibold text-slate-200">Inference Cost Governor</h3>
+              <p class="mt-2 text-sm text-slate-400">Coming Soon</p>
+            </article>
+            <article class="rounded-xl border border-border bg-panel p-4">
+              <h3 class="text-base font-semibold text-slate-200">Growth Signal Navigator</h3>
+              <p class="mt-2 text-sm text-slate-400">Coming Soon</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="space-y-4 rounded-xl border border-border bg-panel p-5 sm:p-6">
+          <h2 id="portfolioHeader" class="text-2xl font-semibold">The MemoryWorld</h2>
+          <a
+            href="https://github.com/MemoryWorld/MemoryWorld"
+            target="_blank"
+            rel="noreferrer"
+            class="block rounded-xl border border-cyan-400/40 bg-gradient-to-r from-cyan-500/15 to-indigo-500/15 p-5 text-center text-base font-semibold text-cyan-200 transition hover:from-cyan-500/25 hover:to-indigo-500/25 sm:text-lg"
+          >
+            Explore My GitHub Universe
+          </a>
+        </section>
+      </main>
+
+      <footer class="border-t border-border px-4 py-6 sm:px-6">
+        <div class="mx-auto flex max-w-6xl flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:items-center sm:justify-between">
+          <a
+            id="linkedinLink"
+            href="https://www.linkedin.com/in/hongyu-chen"
+            target="_blank"
+            rel="noreferrer"
+            class="inline-flex items-center gap-2 text-slate-200 hover:text-cyan-200"
+          >
+            <span aria-hidden="true">in</span>
+            <span>Hongyu Chen | LinkedIn</span>
+          </a>
+          <p id="copyrightText">© 2026 Ricardo. Built for the Age of AI.</p>
+        </div>
+      </footer>
+
+      <button
+        id="backToTop"
+        class="fixed bottom-5 right-5 hidden rounded-full border border-cyan-400/40 bg-panel/95 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-cyan-200 shadow-glow transition hover:bg-cyan-500/20"
+        aria-label="Back to Top"
+      >
+        Back to Top
+      </button>
+    </div>
+
+    <script>
+      const languageContent = {
+        en: {
+          heroTitle: "Ricardo's Digital Nexus",
+          heroSubtitle:
+            "Strategic systems thinking, AI infrastructure rigor, and execution built for the age of intelligent products.",
+          consultingHeader: "Strategic Consulting",
+          consultingLead:
+            'Describe your goals, bottlenecks, or roadmap. Mention "1-on-1 consultation" to see live rates.',
+          verticalHeader: "Vertical AI Solutions",
+          portfolioHeader: "The MemoryWorld",
+          subscribe: "Subscribe to My X",
+          send: "Send",
+          placeholder: "Type here...",
+          botReady: "Top-tier Intelligence: Ready to map your next move.",
+          pricePrefix: "Top-tier Intelligence: 1-on-1 consultation rate is ",
+          priceSuffix: " per hour.",
+          exchangeHint: "Rate basis: fixed FX table (refreshable).",
+          backToTop: "Back to Top",
+        },
+        cn: {
+          heroTitle: "Ricardo 的数字中枢",
+          heroSubtitle: "面向智能时代的战略系统思维、AI 基础设施能力与落地执行力。",
+          consultingHeader: "战略咨询",
+          consultingLead: '描述你的目标、瓶颈或路线图。提到“1-on-1 consultation”即可查看咨询价格。',
+          verticalHeader: "垂直 AI 解决方案",
+          portfolioHeader: "The MemoryWorld",
+          subscribe: "订阅我的 X",
+          send: "发送",
+          placeholder: "请输入内容...",
+          botReady: "顶级智能：已上线，随时为你规划下一步。",
+          pricePrefix: "顶级智能：1 对 1 咨询价格为 ",
+          priceSuffix: " / 小时。",
+          exchangeHint: "汇率说明：固定汇率表（可替换为实时接口）。",
+          backToTop: "返回顶部",
+        },
+        es: {
+          heroTitle: "Nexo Digital de Ricardo",
+          heroSubtitle:
+            "Pensamiento estratégico de sistemas, rigor en infraestructura de IA y ejecución para la era inteligente.",
+          consultingHeader: "Consultoría Estratégica",
+          consultingLead:
+            'Describe tus metas, cuellos de botella o roadmap. Menciona "1-on-1 consultation" para ver tarifas.',
+          verticalHeader: "Soluciones de IA Vertical",
+          portfolioHeader: "The MemoryWorld",
+          subscribe: "Suscríbete a mi X",
+          send: "Enviar",
+          placeholder: "Escribe aquí...",
+          botReady: "Top-tier Intelligence: listo para definir tu próximo movimiento.",
+          pricePrefix: "Top-tier Intelligence: tarifa de consulta 1 a 1 ",
+          priceSuffix: " por hora.",
+          exchangeHint: "Base de cambio: tabla fija (actualizable).",
+          backToTop: "Volver Arriba",
+        },
+        pt: {
+          heroTitle: "Nexus Digital do Ricardo",
+          heroSubtitle:
+            "Pensamento estratégico de sistemas, rigor em infraestrutura de IA e execução para a era inteligente.",
+          consultingHeader: "Consultoria Estratégica",
+          consultingLead:
+            'Descreva metas, gargalos ou roadmap. Mencione "1-on-1 consultation" para ver valores.',
+          verticalHeader: "Soluções Verticais de IA",
+          portfolioHeader: "The MemoryWorld",
+          subscribe: "Inscreva-se no meu X",
+          send: "Enviar",
+          placeholder: "Digite aqui...",
+          botReady: "Top-tier Intelligence: pronto para mapear seu próximo passo.",
+          pricePrefix: "Top-tier Intelligence: valor da consultoria 1 a 1 é ",
+          priceSuffix: " por hora.",
+          exchangeHint: "Base cambial: tabela fixa (pode trocar por API em tempo real).",
+          backToTop: "Voltar ao Topo",
+        },
+      };
+
+      const exchangeRates = {
+        CNY: 1,
+        USD: 0.14,
+        EUR: 0.13,
+        BRL: 0.73,
+      };
+
+      const currencyByLanguage = {
+        en: "USD",
+        cn: "CNY",
+        es: "EUR",
+        pt: "BRL",
+      };
+
+      const languageSelector = document.getElementById("langSwitcher");
+      const chatLog = document.getElementById("chatLog");
+      const chatInput = document.getElementById("chatInput");
+      const sendBtn = document.getElementById("sendBtn");
+      const backToTop = document.getElementById("backToTop");
+
+      const uiElements = {
+        heroTitle: document.getElementById("heroTitle"),
+        heroSubtitle: document.getElementById("heroSubtitle"),
+        consultingHeader: document.getElementById("consultingHeader"),
+        consultingLead: document.getElementById("consultingLead"),
+        verticalHeader: document.getElementById("verticalHeader"),
+        portfolioHeader: document.getElementById("portfolioHeader"),
+        subscribe: document.getElementById("subscribeButton"),
+        backToTop: document.getElementById("backToTop"),
+      };
+
+      function formatRate(lang) {
+        const cnyBase = 4000;
+        const currency = currencyByLanguage[lang];
+        const amount = cnyBase * exchangeRates[currency];
+        const maxFraction = currency === "CNY" ? 0 : 2;
+        const formatted = new Intl.NumberFormat(undefined, {
+          style: "currency",
+          currency,
+          minimumFractionDigits: 0,
+          maximumFractionDigits: maxFraction,
+        }).format(amount);
+        return { formatted, currency };
+      }
+
+      function addBotMessage(text) {
+        const el = document.createElement("div");
+        el.className = "rounded-md border border-border bg-panel p-3 text-slate-200";
+        el.textContent = text;
+        chatLog.appendChild(el);
+        chatLog.scrollTop = chatLog.scrollHeight;
+      }
+
+      function addUserMessage(text) {
+        const wrap = document.createElement("div");
+        wrap.className = "text-right";
+        const el = document.createElement("span");
+        el.className = "inline-block rounded-md border border-cyan-400/30 bg-cyan-500/10 px-3 py-2 text-cyan-100";
+        el.textContent = text;
+        wrap.appendChild(el);
+        chatLog.appendChild(wrap);
+      }
+
+      function renderLanguage(lang) {
+        const t = languageContent[lang];
+        uiElements.heroTitle.textContent = t.heroTitle;
+        uiElements.heroSubtitle.textContent = t.heroSubtitle;
+        uiElements.consultingHeader.textContent = t.consultingHeader;
+        uiElements.consultingLead.textContent = t.consultingLead;
+        uiElements.verticalHeader.textContent = t.verticalHeader;
+        uiElements.portfolioHeader.textContent = t.portfolioHeader;
+        uiElements.subscribe.textContent = t.subscribe;
+        sendBtn.textContent = t.send;
+        chatInput.placeholder = t.placeholder;
+        uiElements.backToTop.textContent = t.backToTop;
+      }
+
+      function processMessage() {
+        const input = chatInput.value.trim();
+        if (!input) return;
+
+        const lang = languageSelector.value;
+        const t = languageContent[lang];
+        addUserMessage(input);
+        chatInput.value = "";
+
+        const low = input.toLowerCase();
+        if (low.includes("1-on-1 consultation")) {
+          const rate = formatRate(lang);
+          addBotMessage(`${t.pricePrefix}${rate.formatted}${t.priceSuffix} ${t.exchangeHint}`);
+          return;
+        }
+
+        addBotMessage("Top-tier Intelligence: Hermes Agent endpoint is standing by for this request.");
+      }
+
+      languageSelector.addEventListener("change", (event) => {
+        const lang = event.target.value;
+        renderLanguage(lang);
+      });
+
+      sendBtn.addEventListener("click", processMessage);
+      chatInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") processMessage();
+      });
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 320) {
+          backToTop.classList.remove("hidden");
+        } else {
+          backToTop.classList.add("hidden");
+        }
+      });
+
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      renderLanguage("en");
+    </script>
+  </body>
+</html>

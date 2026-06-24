@@ -1,0 +1,4 @@
+ingress:
+  - hostname: blog.ricardomchen.com
+    service: http://wordpress:80
+  - service: http_status:404

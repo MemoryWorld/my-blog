@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.*
+*.log
+cloudflared.deb
+.claude/settings.local.json
